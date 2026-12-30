@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kayıt ol | YAZEK</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<site-header></site-header>
+
+<div class="container">
+  <form id="signupForm" class="section-card signup" novalidate>
+    <h2>Kayıt ol</h2>
+    <label for="fullName">Ad Soyad</label>
+    <input type="text" id="fullName">
+    <label for="email">E-posta</label>
+    <input type="email" id="email" placeholder="ornek@mail.com">
+    <label for="password">Şifre</label>
+    <input type="password" id="password">
+    <label for="confirmPassword">Şifre tekrar</label>
+    <input type="password" id="confirmPassword">
+    <label class="show"><input type="checkbox" id="showPassword"> Şifreyi göster</label>
+    <p id="message" role="alert"></p>
+    <button type="submit">Kayıt ol</button>
+  </form>
+</div>
+
+<site-footer></site-footer>
+<script src="components.js"></script>
+<script src="signup.js"></script>
+</body>
+</html>
